@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 顺序必须与 DialFace 枚举一致（MainActivity 用下标取值） -->
+    <string-array name="face_labels">
+        <item>模拟时钟</item>
+        <item>数字时钟</item>
+        <item>驾驶员车速表</item>
+        <item>多彩时钟</item>
+        <item>环形时速表</item>
+        <item>赛道时速表</item>
+        <item>光带时速表</item>
+        <item>照片</item>
+    </string-array>
+</resources>

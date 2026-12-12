@@ -1,0 +1,75 @@
+{
+  "source": "S56_202306161348.csv",
+  "header": [
+    "AVNID",
+    "propertyID",
+    "AREAID",
+    "PropertyValueType",
+    "VirtualCarId",
+    "Value Description",
+    "VirtualCarValue"
+  ],
+  "total_rows": 1270,
+  "signals": {
+    "PERF_VEHICLE_SPEED": {
+      "avnid": "0x84",
+      "name": "PERF_VEHICLE_SPEED",
+      "property_id": "0x11600207",
+      "area_id": "0x0",
+      "value_type": "60",
+      "virtual_car_id": "1025",
+      "value_desc": "/",
+      "virtual_value": "/"
+    },
+    "PERF_VEHICLE_SPEED_VALID": {
+      "avnid": "0x84",
+      "name": "PERF_VEHICLE_SPEED_VALID",
+      "property_id": "0x11400208",
+      "area_id": "0x0",
+      "value_type": "40",
+      "virtual_car_id": "1026",
+      "value_desc": "0x0 0x1",
+      "virtual_value": "1 2"
+    },
+    "GEAR_SELECTION": {
+      "avnid": "0x84",
+      "name": "GEAR_SELECTION",
+      "property_id": "0x11400400",
+      "area_id": "0x0",
+      "value_type": "40",
+      "virtual_car_id": "597",
+      "value_desc": "0x0 0x1 0x2 0x3 0x4 0x5 0x6 0x7 0x8 0x9 0xA 0xB 0xC 0xD 0xE 0xF",
+      "virtual_value": "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15"
+    },
+    "AP_NAVI_SPEED_LIMIT_VALUE": {
+      "avnid": "0x86",
+      "name": "AP_NAVI_SPEED_LIMIT_VALUE",
+      "property_id": "0x214000A3",
+      "area_id": "0x0",
+      "value_type": "40",
+      "virtual_car_id": "1551",
+      "value_desc": "0x0 0x01 0x02 0x03 0x04 0x05 0x06 0x07 0x08 0x09 0x0A 0x0B 0x0C 0x0D 0x0E 0x0F 0x10 0x11 0x12 0x13 0x14 0x15 0x16 0x17 0x18 0x19 0x1A",
+      "virtual_value": "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26"
+    },
+    "AP_NAVI_SPEED_LIMIT_UNITS": {
+      "avnid": "0x86",
+      "name": "AP_NAVI_SPEED_LIMIT_UNITS",
+      "property_id": "0x214000A2",
+      "area_id": "0x0",
+      "value_type": "40",
+      "virtual_car_id": "1552",
+      "value_desc": "0x0 0x1 0x2 0x3",
+      "virtual_value": "0 1 2 3"
+    },
+    "ICM_VEHSPEED_DISP_RESPONE": {
+      "avnid": "0x84",
+      "name": "ICM_VEHSPEED_DISP_RESPONE",
+      "property_id": "0x21600C6F",
+      "area_id": "0x0",
+      "value_type": "60",
+      "virtual_car_id": "680",
+      "value_desc": "/",
+      "virtual_value": "/"
+    }
+  }
+}

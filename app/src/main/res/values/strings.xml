@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">悬浮车速表</string>
+    <string name="overlay_channel_name">悬浮车速表服务</string>
+    <string name="notification_title">悬浮车速表运行中</string>
+    <string name="notification_text">点击可打开控制面板</string>
+    <string name="start_overlay">启动悬浮表盘</string>
+    <string name="stop_overlay">停止悬浮表盘</string>
+    <string name="grant_overlay_permission">授予悬浮窗权限</string>
+    <string name="face_selector_label">表盘样式（选择后即时生效）</string>
+    <string name="data_source_label">数据源</string>
+    <string name="status_ready">就绪</string>
+    <string name="status_no_permission">等待权限</string>
+</resources>

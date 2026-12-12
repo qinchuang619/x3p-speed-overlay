@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#FF0A0E14</color>
+    <color name="accent">#FFFF7A29</color>
+    <color name="accent_cyan">#FF29D3FF</color>
+    <color name="dial_track">#33FFFFFF</color>
+    <color name="dial_tick">#B3FFFFFF</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FF9BA6B4</color>
+    <color name="calm">#FF4ADE80</color>
+    <color name="warn">#FFFBBF24</color>
+    <color name="danger">#FFF87171</color>
+</resources>
