@@ -1,5 +1,7 @@
 # X3P 车机悬浮表盘（8 款可切换）
 
+**仓库地址**：https://github.com/qinchuang619/x3p-speed-overlay
+
 一款可在 X3P（Android Automotive）车机上运行的悬浮表盘：可拖动半透明悬浮窗。
 前 4 款移植自 `Pan-wh/esp32-car-dashboard`，新增 3 款自研时速表，另有照片表盘，
 设置中可随时切换并自动记住选择。4 款时速表直接读取**奇瑞 X3P 实时 VHAL 车速**，
