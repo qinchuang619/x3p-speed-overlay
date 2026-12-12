@@ -2,10 +2,42 @@
 
 **仓库地址**：https://github.com/qinchuang619/x3p-speed-overlay
 
-一款可在 X3P（Android Automotive）车机上运行的悬浮表盘：可拖动半透明悬浮窗。
+一款可在奇瑞车机（Android Automotive）上运行的悬浮表盘：可拖动半透明悬浮窗。
 前 4 款移植自 `Pan-wh/esp32-car-dashboard`，新增 3 款自研时速表，另有照片表盘，
-设置中可随时切换并自动记住选择。4 款时速表直接读取**奇瑞 X3P 实时 VHAL 车速**，
+设置中可随时切换并自动记住选择。4 款时速表直接读取**实时 VHAL 车速**，
 读取失败时明确显示 `NO VHAL`，不回退模拟数据。
+
+![8 款表盘预览](docs/images/our-8-faces.png)
+
+## 适配车型
+
+| 车系 | 车型 | 说明 |
+|---|---|---|
+| 奇瑞 iCAR | **iCAR 03 / 03T** | Android Automotive 车机，VHAL `PERF_VEHICLE_SPEED` |
+| 奇瑞风云 | **风云 X3 / X3P / X3L** | Android Automotive 车机，VHAL `PERF_VEHICLE_SPEED` |
+
+> App 名称沿用工程代号 `X3P-SpeedOverlay`，实际适用于上表全部车型。
+> 不同车型的 VHAL 权限策略可能不同；若显示 `NO VHAL`，按下方权限脚本诊断。
+
+## 表盘样式预览
+
+下面 6 张是参考仓库 `Pan-wh/esp32-car-dashboard` 的原版样式图（图库存档于 `docs/images/`）：
+
+| 模拟时钟 | 数字时钟 | 驾驶员车速表 |
+|:---:|:---:|:---:|
+| ![模拟时钟](docs/images/01-animated.png) | ![数字时钟](docs/images/02-minimal.png) | ![驾驶员车速表](docs/images/03-speed.png) |
+
+| 多彩时钟 | 导航卡片（本工程已移除） | 照片 |
+|:---:|:---:|:---:|
+| ![多彩时钟](docs/images/04-color.png) | ![导航卡片](docs/images/05-nav-map.png) | ![照片](docs/images/06-photo.png) |
+
+三态表情与全款式合成图：
+
+| 驾驶员三态 | 全部 6 款合成 |
+|:---:|:---:|
+| ![三态](docs/images/speed-3stages.png) | ![全部表盘](docs/images/all-faces-v2.png) |
+
+> 注：本工程实际提供 8 款，其中导航卡片已按需求移除，另新增环形 / 赛道 / 光带 3 款时速表。
 
 ## 8 款表盘
 
